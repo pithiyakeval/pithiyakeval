@@ -13,7 +13,7 @@
 
 <p><a href="https://github.com/pithiyakeval/hiver-sde-takehome"><img src="cards/repo-hiver-sde-takehome.svg" width="100%" alt="hiver-sde-takehome: AI customer-support agent for the Hiver SDE intern take-home assignment"></a></p>
 
-<p><img src="cards/contributions.svg" width="100%" alt="145 contributions in the last year"></p>
+<p><img src="cards/contributions.svg" width="100%" alt="140 contributions in the last year"></p>
 <!-- cards:end -->
 
 <sub>Cards are rendered by <code>render_cards.py</code> and refreshed daily by GitHub Actions.</sub>
